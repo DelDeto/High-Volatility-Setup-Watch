@@ -1,7 +1,7 @@
 {
   "version": "V3.5",
   "created_at": null,
-  "updated_at": "2026-11-24T18:43:31.612320+00:00",
+  "updated_at": "2026-11-30T00:57:58.257296+00:00",
   "records": [
     {
       "signal_id": "0d71f396d03e05b5",
@@ -9101,7 +9101,7 @@
       "first_seen_at": "2026-11-24T16:45:00+00:00",
       "last_seen_at": "2026-11-24T16:45:00+00:00",
       "scanner_status": "DEVELOPING",
-      "tracking_status": "MONITORING",
+      "tracking_status": "EXPIRED",
       "initial_rank": 1,
       "latest_rank": 1,
       "latest_score": 88,
@@ -9133,8 +9133,8 @@
       "mfe_r": null,
       "mae_r": null,
       "closed_at": null,
-      "expired_at": null,
-      "outcome": null,
+      "expired_at": "2026-11-30T00:57:58.257185+00:00",
+      "outcome": "EXPIRED",
       "actual_r": null,
       "exit_price": null,
       "hold_hours": null,
